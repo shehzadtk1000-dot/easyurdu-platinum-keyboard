@@ -1,0 +1,1 @@
+# easyurdu-platinum-keyboard
